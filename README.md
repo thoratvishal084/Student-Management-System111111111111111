@@ -4,9 +4,9 @@
 Student Management System
 
 ## Team Members
-1. Vaishnavi - Team Leader
-2. Archana - Frontend Developer
-3. Sakshi - Backend Developer
+1. Vishal - Team Leader
+2. Nilesh - Frontend Developer
+3. Sanku - Backend Developer
 
 ## Project Description
 This project is used to manage student information,
